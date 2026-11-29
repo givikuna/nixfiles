@@ -15,8 +15,9 @@
     (if (string-prefix? s "#")
         (substring s 1)
         s))
-  (unless (= (string-length clean) 6)
-    (error "hex string must be 7 hex digits"))
+  (unless
+    (= (string-length clean) 6)
+    (error "hex string must be 6 hex digits"))
   (values (string->number (substring clean 0 2) 16)
           (string->number (substring clean 2 4) 16)
           (string->number (substring clean 4 6) 16)))
@@ -26,11 +27,13 @@
 
 (command-line
   #:program "color-convert"
-  #:once-each
-  ["--hex <R> <G> <B>" "convert rgb -> hex" (mode 'hex)]
-  ["--rgb <hex>" "convert hex -> rgb" (mode 'rgb)]
-  #:args input_args
-  (args input_args))
+  #:once-any
+  [("--hex") r g b "convert rgb -> hex"
+   (mode 'hex)
+   (args (list r g b))]
+  [("--rgb") hex "convert hex -> rgb"
+   (mode 'rgb)
+   (args (list hex))])
 
 (case (mode)
   [(hex)
@@ -39,7 +42,8 @@
       (define r (string->number r-str))
       (define g (string->number g-str))
       (define b (string->number b-str))
-      (unless (and r g b (<= 0 r 255) (<= 0 g 255) (<= 0 b 255))
+      (unless
+        (and r g b (<= 0 r 255) (<= 0 g 255) (<= 0 b 255))
         (error "rgb values must be 3 integers 0-255"))
       (displayln (rgb->hex r g b))]
      [_ (error "usage: color-convert -hex <R> <G> <B>")])]

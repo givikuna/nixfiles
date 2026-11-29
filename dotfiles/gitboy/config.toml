@@ -99,6 +99,7 @@ repos = [
     "https://github.com/givikuna/TEST-auth0_with_expressjs",
     "https://github.com/givikuna/qtuatho0test",
     "https://github.com/givikuna/lean4-playground.git",
+    "https://github.com/helix-editor/helix.git",
     "https://github.com/givikuna/comp-prog",
 ]
 
@@ -109,7 +110,7 @@ repos = [
 
 [folders."~/Builders/"]
 repos = [
-    "https://github.com/helix-editor/helix.git",
+    "https://codeberg.org/giviko/gv-themes.git",
 ]
 
 [folders."~/Edu"]
