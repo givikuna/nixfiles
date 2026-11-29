@@ -1,6 +1,15 @@
-{ inputs, ... }: {
+{
+  inputs,
+  lib,
+  groups,
+  ...
+}:
+{
   imports = [
     inputs.luciole.homeModules.default
+  ]
+  ++ lib.optionals groups.hyprgruvboxers [
+    ./themes/gruvbox.nix
   ];
 
   programs.luciole = {
@@ -16,7 +25,8 @@
 
         filename_truncation = "middle";
 
-        show_hidden = true;
+        color_scheme = "dark";
+        show_hidden = false;
         show_emblems = true;
         show_backups = true;
         always_show_status_bar = true;

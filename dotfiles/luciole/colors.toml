@@ -1,0 +1,77 @@
+[dark]
+primary                = "#EA9E48"
+on_primary             = "#000000"
+primary_container      = "#3c3c3c"
+on_primary_container   = "#AE5328"
+
+secondary              = "#99A8B4"
+on_secondary           = "#2c2c2c"
+secondary_container    = "#6d4e58"
+on_secondary_container = "#e0c28f"
+
+tertiary               = "#D3869B"
+on_tertiary            = "#2c2c2c"
+tertiary_container     = "#fabd2f"
+on_tertiary_container  = "#ffffff"
+
+error                  = "#ea6963"
+on_error               = "#2c2c2c"
+error_container        = "#8e3a38"
+on_error_container     = "#fb4934"
+
+surface                  = "#2c2c2c"
+on_surface               = "#d4be98"
+on_surface_variant       = "#a89984"
+
+surface_container_low      = "#2c2c2c"
+surface_container          = "#2c2c2c"
+surface_container_high     = "#2c2c2c"
+surface_container_highest  = "#665c54"
+
+outline_variant          = "#5a524c"
+shadow                   = "#1d2021"
+scrim                    = "#000000"
+
+hover                    = "#D3869B"
+on_hover                 = "#2c2c2c"
+
+
+#
+
+
+[light]
+primary                = "#458588"
+on_primary             = "#fbf1c7"
+primary_container      = "#83a598"
+on_primary_container   = "#282828"
+
+secondary              = "#b16286"
+on_secondary           = "#fbf1c7"
+secondary_container    = "#d3869b"
+on_secondary_container = "#282828"
+
+tertiary               = "#b57614"
+on_tertiary            = "#fbf1c7"
+tertiary_container     = "#d79921"
+on_tertiary_container  = "#282828"
+
+error                  = "#9d0006"
+on_error               = "#fbf1c7"
+error_container        = "#cc241d"
+on_error_container     = "#282828"
+
+surface                = "#fbf1c7"
+on_surface             = "#3c3836"
+on_surface_variant     = "#7c6f64"
+
+surface_container_low      = "#f2e5bc"
+surface_container          = "#ebdbb2"
+surface_container_high     = "#d5c4a1"
+surface_container_highest  = "#bdae93"
+
+outline_variant        = "#bdae93"
+shadow                 = "#d5c4a1"
+scrim                  = "#000000"
+
+hover                  = "#458588"
+on_hover               = "#fbf1c7"
