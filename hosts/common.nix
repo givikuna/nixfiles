@@ -28,8 +28,6 @@
 
     ./_modules/misc/fonts.nix
 
-    ./_modules/xdg/portal.nix
-
     ./_modules/nix/default.nix
 
     ./_modules/secrets/ynternals.nix
@@ -44,6 +42,7 @@
 
     # CAREFUL HERE
     ./_hotfix
+    ./_modules/_meta/xdg/portal.nix
   ]
   ++ lib.optionals groups.waydroiders [
     ./_modules/virt/waydroid.nix

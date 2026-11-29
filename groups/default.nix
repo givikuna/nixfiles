@@ -156,4 +156,20 @@
   lenovo-legioners = [
     # "minotaur"
   ];
+
+  waylanders = [
+    "minotaur"
+    "pilgrim"
+  ];
+
+  desktopers = [
+    "minotaur"
+    "pilgrim"
+    "colossus"
+  ];
+
+  hyprlanders = [
+    "minotaur"
+    "pilgrim"
+  ];
 }

@@ -203,6 +203,9 @@
     # glistix.url = "github:Glistix/glistix";
     # glistix.inputs.nixpkgs.follows = "nixpkgs";
 
+    # file mgmt
+    luciole.url = "github:noctalia-dev/luciole";
+
     #
 
     #
