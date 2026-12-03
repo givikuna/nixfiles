@@ -1,178 +1,298 @@
 {
-  wyrteners = [
-    # "minotaur"
-  ];
+  groups = {
+    wyrteners = {
+      members = [ ];
+    };
 
-  waydroiders = [
-    "minotaur"
-    "pilgrim"
-  ];
+    waydroiders = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  imbaers = [
-    # "minotaur"
-    # "pilgrim"
-  ];
+    imbaers = {
+      members = [ ];
+    };
 
-  guixers = [
-    "minotaur"
-    "pilgrim"
-  ];
+    guixers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [ ];
+    };
 
-  flatpakkers = [
-    "minotaur"
-    "pilgrim"
-    "colossus"
-    "nomad"
-  ];
+    flatpakkers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  boxers = [
-    "minotaur"
-    "pilgrim"
-  ];
+    boxers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  proton-vpners = [
-    "minotaur"
-    "pilgrim"
-    "nomad"
-    "colossus"
-  ];
+    proton-vpners = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  davinciers = [
-    # "minotaur"
-  ];
+    davinciers = {
+      members = [
+        # "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
+    seraphimers = {
+      members = [
+        # "minotaur"
+        # "pilgrim"
+        # "orion"
+      ];
+    };
 
-  seraphimers = [
-    # "minotaur"
-    # "pilgrim"
-    # "orion"
-  ];
+    seraphim-lighthouses = {
+      members = [
+        # "hammond"
+      ];
+      enforces = [
+        "serverers"
+      ];
+    };
 
-  seraphim-lighthouses = [
-    "hammond"
-  ];
+    systemd-booters = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+    };
 
-  systemd-booters = [
-    "minotaur"
-    "pilgrim"
-    "orion"
-    "nomad"
-    "colossus"
-  ];
+    grubbers = {
+      members = [
+        # "hammond"
+      ];
+    };
 
-  grubbers = [
-    "hammond"
-  ];
+    gpu-screen-recorderers = {
+      members = [
+        "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+        "nix-gamers"
+      ];
+    };
 
-  gpu-screen-recorderers = [
-    "minotaur"
-  ];
+    rewinders = {
+      members = [
+        # "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  rewinders = [
-    # "minotaur"
-  ];
+    ekapkgers = {
+      members = [
+        # "minotaur"
+      ];
+    };
 
-  ekapkgers = [
-    # "minotaur"
-  ];
+    gvpkgers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+    };
 
-  gvpkgers = [
-    "minotaur"
-    "pilgrim"
-  ];
+    evixers = {
+      members = [
+        # "minotaur"
+        # "pilgrim"
+      ];
+    };
 
-  evixers = [
-    # "minotaur"
-    # "pilgrim"
-  ];
+    grammers = {
+      members = [
+        "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  grammers = [
-    "minotaur"
-  ];
+    hyprgruvboxers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+        # "colossus"
+      ];
+      enforces = [
+        "hyprlanders"
+        "desktopers"
+        "waylanders"
+      ];
+    };
 
-  hyprgruvboxers = [
-    "minotaur"
-    "pilgrim"
-    "colossus"
-  ];
+    gnomecatters = {
+      members = [
+        # "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+        "waylanders"
+      ];
+    };
 
-  gnomecatters = [
-    # "pilgrim"
-  ];
+    plasmacatters = {
+      members = [
+        # "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+        "waylanders"
+      ];
+    };
 
-  plasmacatters = [
-    # "pilgrims"
-  ];
+    neocosmiccers = {
+      members = [
+        # "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+        "waylanders"
+      ];
+    };
 
-  neocosmiccers = [
-    # "minotaur"
-  ];
+    ryokuers = {
+      members = [
+        # "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+        "waylanders"
+      ];
+    };
 
-  ryokuers = [
-    # "minotaur"
-  ];
+    dockerers = {
+      members = [
+        "pilgrim"
+        "minotaur"
+      ];
+    };
 
-  dockerers = [
-    "pilgrim"
-    "minotaur"
-  ];
+    glistixers = {
+      members = [
+        #
+      ];
+    };
 
-  glistixers = [
-    #
-  ];
+    multiversers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+        # "orion"
+        # "hammond"
+        # "nomad"
+        # "colossus"
+      ];
+    };
 
-  multiversers = [
-    "minotaur"
-    "pilgrim"
-    "orion"
-    "hammond"
-    "nomad"
-    "colossus"
-  ];
+    nix-gamers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  nix-gamers = [
-    "minotaur"
-    "pilgrim"
-  ];
+    determinaters = [
+      #
+    ];
 
-  determinaters = [
-    #
-  ];
+    resume-workers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  resume-workers = [
-    "minotaur"
-    "pilgrim"
-  ];
+    torrers = [
+      # "minotaur"
+    ];
 
-  torrers = [
-    # "minotaur"
-  ];
+    aigesters = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+    };
 
-  aigesters = [
-    "minotaur"
-    "pilgrim"
-  ];
+    lenovo-legioners = [
+      # "minotaur"
+    ];
 
-  lenovo-legioners = [
-    # "minotaur"
-  ];
+    waylanders = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  waylanders = [
-    "minotaur"
-    "pilgrim"
-  ];
+    desktopers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+        # "colossus"
+      ];
+      excludes = [
+        "serverers"
+      ];
+    };
 
-  desktopers = [
-    "minotaur"
-    "pilgrim"
-    "colossus"
-  ];
+    serverers = { };
 
-  hyprlanders = [
-    "minotaur"
-    "pilgrim"
-  ];
+    hyprlanders = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
 
-  sls-steamers = [
-    # "minotaur"
-  ];
+    sls-steamers = [
+      # "minotaur"
+    ];
+  };
 }

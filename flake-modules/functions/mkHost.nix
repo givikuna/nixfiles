@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, ygrps-eval, ... }:
 {
   hostname,
   type ? "desktop",
@@ -8,34 +8,19 @@
   ekapkgs,
   gvpkgs,
 }:
-let
-  host-grps =
-    let
-      lib = inputs.nixpkgs.lib;
-      group-defs = import ../../groups/default.nix;
-    in
-    let
-      grp-attrs = builtins.attrNames group-defs;
-      grp-fn = group: builtins.elem hostname group-defs.${group};
-    in
-    lib.genAttrs grp-attrs grp-fn;
-in
 inputs.nixpkgs.lib.nixosSystem {
-  specialArgs =
-    let
-      aigest = inputs.aigest;
-    in
-    {
-      inherit
-        inputs
-        username
-        version
-        hostname
-        ekapkgs
-        aigest
-        ;
-      groups = host-grps;
-    };
+  # for-host returns { groups = <flags>; ygrps = <lib>; }
+  specialArgs = (ygrps-eval.for-host hostname) // {
+    inherit
+      inputs
+      username
+      version
+      hostname
+      ekapkgs
+      ;
+    aigest = inputs.aigest;
+  };
+
   system = system;
 
   modules = [
@@ -43,7 +28,6 @@ inputs.nixpkgs.lib.nixosSystem {
     #                     SYSTEM
     # ============================================
 
-    # configuration.nix per host
     ../../hosts/${hostname}/configuration.nix
 
     {
@@ -60,7 +44,6 @@ inputs.nixpkgs.lib.nixosSystem {
     #               HOME MANAGER
     # ============================================
 
-    # home-manager
     inputs.home-manager.nixosModules.home-manager
 
     {
@@ -72,7 +55,6 @@ inputs.nixpkgs.lib.nixosSystem {
         extraSpecialArgs = {
           inherit inputs username hostname;
           host-name = hostname;
-          groups = host-grps;
           ekapkgs = ekapkgs;
           gvpkgs = gvpkgs;
         };
@@ -80,5 +62,11 @@ inputs.nixpkgs.lib.nixosSystem {
         users.${username} = import ../../home-manager/hosts/${hostname}.nix;
       };
     }
+
+    # ============================================
+    #                 HOST GROUPS
+    # ============================================
+
+    inputs.ygrps.nixosModules.home-bridge
   ];
 }

@@ -2126,6 +2126,7 @@
         "rip": "rip",
         "ryoku": "ryoku",
         "sls-steam": "sls-steam",
+        "ygrps": "ygrps",
         "ynternals": "ynternals",
         "ysyldur": "ysyldur",
         "zptr": "zptr"
@@ -2696,6 +2697,21 @@
       "original": {
         "owner": "pyproject-nix",
         "repo": "uv2nix",
+        "type": "github"
+      }
+    },
+    "ygrps": {
+      "locked": {
+        "lastModified": 1796263304,
+        "narHash": "sha256-VFIK25Av/GuXVtX524hElrRMeeCIADjor4Alvj0Ta64=",
+        "owner": "givikuna",
+        "repo": "ygrps",
+        "rev": "763d03834a8298cf2c1297ed84321050c5f38168",
+        "type": "github"
+      },
+      "original": {
+        "owner": "givikuna",
+        "repo": "ygrps",
         "type": "github"
       }
     },

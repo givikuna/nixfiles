@@ -17,26 +17,38 @@ let
   ekapkgs = inputs.ekapkgs.legacyPackages.${system};
   gvpkgs = inputs.gvpkgs.packages.${system};
 
+  ygrps-eval = inputs.ygrps.lib.eval {
+    defs = ../groups/default.nix;
+    known-hosts = [
+      "minotaur"
+      # "nomad"
+      "pilgrim"
+      # "colossus"
+      # "orion"
+      # "hammond"
+    ];
+  };
+
   nixosConfigurations =
     let
-      mkHost = import ./functions/mkHost.nix { inherit inputs; };
+      mkHost = import ./functions/mkHost.nix { inherit inputs ygrps-eval; };
 
       hosts = {
         minotaur = {
           type = "desktop";
         };
-        nomad = {
-          type = "desktop";
-        };
+        # nomad = {
+        #   type = "desktop";
+        # };
         pilgrim = {
           type = "desktop";
         };
-        colossus = {
-          type = "desktop";
-        };
-        orion = {
-          type = "server";
-        };
+        # colossus = {
+        #   type = "desktop";
+        # };
+        # orion = {
+        #   type = "server";
+        # };
       };
     in
     builtins.mapAttrs (
@@ -82,6 +94,12 @@ in
 
     commit = self.rev or null;
     isDirty = !(self ? rev);
+  };
+
+  checks.${system} = {
+    ygrps =
+      assert ygrps-eval.check;
+      pkgs.runCommand "ygrps-check" { } "touch $out";
   };
 
   # checks.${system} = tests;
