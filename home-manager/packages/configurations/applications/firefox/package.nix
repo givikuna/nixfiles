@@ -75,7 +75,7 @@
         "gfx.downloadable_fonts.enabled" = true;
 
         "devtools.chrome.enabled" = true;
-        "devtools.debugger.remote-enabled" = true;
+        "devtools.debugger.remote-enabled" = false;
 
         "browser.tabs.groups.enabled" = true;
 
