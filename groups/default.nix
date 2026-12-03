@@ -171,4 +171,8 @@
     "minotaur"
     "pilgrim"
   ];
+
+  sls-steamers = [
+    # "minotaur"
+  ];
 }
