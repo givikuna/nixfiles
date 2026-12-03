@@ -1,14 +1,20 @@
 {
   # pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  imports = [
-    ../../packages/configurations/applications/dolphin/package.nix
-    ../../packages/configurations/applications/luciole/package.nix
-  ];
+  imports =
+    [ ]
+    ++ lib.optionals groups.desktopers [
+      ../../packages/configurations/applications/dolphin/package.nix
+      ../../packages/configurations/applications/luciole/package.nix
+    ];
 
-  home.packages = [
-    # thunar
-  ];
+  home.packages =
+    [ ]
+    ++ lib.optionals groups.desktopers [
+      # thunar
+    ];
 }

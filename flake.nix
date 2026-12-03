@@ -159,7 +159,7 @@
     #                  PACKAGES
     # ============================================
 
-    # ripgrep
+    # rip
     rip.url = "github:cesarferreira/rip";
     rip.inputs.nixpkgs.follows = "nixpkgs";
 

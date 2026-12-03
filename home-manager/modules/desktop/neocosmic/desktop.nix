@@ -1,7 +1,9 @@
-{ ... }:
+{ lib, groups, ... }:
 {
-  imports = [
-    ./configs/configs.nix
-    ./settings/settings.nix
-  ];
+  imports =
+    [ ]
+    ++ lib.optionals groups.neocosmiccers [
+      ./configs/configs.nix
+      ./settings/settings.nix
+    ];
 }

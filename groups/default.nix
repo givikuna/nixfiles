@@ -92,7 +92,6 @@
   hyprgruvboxers = [
     "minotaur"
     "pilgrim"
-    "orion"
     "colossus"
   ];
 

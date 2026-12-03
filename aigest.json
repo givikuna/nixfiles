@@ -13,6 +13,17 @@
         },
         "wallpapers": {
             "ignore": true
+        },
+        "tmp": {
+            "ignore": true
+        }
+    },
+    "profiles": {
+        "flakeys": {
+            "includeOnly": {
+                "dirs": ["./flake-modules/", "groups/"],
+                "files": ["./flake.nix"]
+            }
         }
     }
 }

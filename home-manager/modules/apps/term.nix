@@ -1,13 +1,24 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  imports = [
-    ../../packages/configurations/applications/kitty/package.nix
-  ];
+  imports =
+    [ ]
+    ++ lib.optionals groups.desktopers [
+      ../../packages/configurations/applications/kitty/package.nix
+    ];
 
-  home.packages = with pkgs; [
-    tuxedo
-  ];
+  config = lib.mkIf groups.desktopers {
+    home.packages =
+      [ ]
+      ++ lib.optionals groups.desktopers (
+        with pkgs;
+        [
+          tuxedo
+        ]
+      );
+  };
 }

@@ -43,10 +43,10 @@ This is a document that changes a lot.
 - [ ] Get `wyrten` to work correctly
 - [ ] Figure out why setup is difficult with `guix` and `imba` derivations
 - [ ] Proper `Elvish` and `ZSH` configs
-- [ ] Document and QoL [nixtants](https://github.com/givikuna/nixtants)
+- [x] Document and QoL [nixtants](https://github.com/givikuna/nixtants)
 - [ ] Complete and use [nixboxd](https://github.com/givikuna/nixboxd)
 - [ ] Document and QoL [gitboy](https://github.com/givikuna/gitboy)
-- [ ] Document and QoL [ynternals](https://github.com/givikuna/ynternals)
+- [x] Document and QoL [ynternals](https://github.com/givikuna/ynternals)
 - [ ] Write README.md files for every major module/folder & document as much of the codebase as possible
 - [ ] Set up a `devenv` environment to work on the configuration in to eliminate global package pollution
     - [ ] Consider [git-hooks.nix](https://github.com/cachix/git-hooks.nix)
@@ -140,5 +140,4 @@ This is a document that changes a lot.
 ## Parking Lot ⚪
 
 - [ ] A nix configurable terminal-based modal editor that isn't annoying and comes with sane defaults (realistically going to make my own one)
-- [ ] Translate random shell scripts to `Elvish` and `Nushell`
 - [ ] Test [nix-on-droid](https://github.com/nix-community/nix-on-droid)

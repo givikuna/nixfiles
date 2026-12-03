@@ -1,15 +1,24 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  imports = [
-    # ./devtools/android-dev.nix
+  imports =
+    [ ]
+    ++ lib.optionals groups.desktopers [
+      # ./devtools/android-dev.nix
 
-    ../packages/derivations/applications/fyrox-project-manager/package.nix
-  ];
+      ../packages/derivations/applications/fyrox-project-manager/package.nix
+    ];
 
-  home.packages = with pkgs; [
-    godot
-  ];
+  home.packages =
+    [ ]
+    ++ lib.optionals groups.desktopers (
+      with pkgs;
+      [
+        godot
+      ]
+    );
 }

@@ -3,9 +3,9 @@ message:
     msg: >-
         This configuration is a personal NixOS configuration. If referencing academically, please cite it appropriately.
 type: software
-title: Givi's Nixfiles
+title: Nixfiles
 authors:
-    - given-names: Givi Tsvariani
+    - given-names: Tsvariani Givi
       affiliation: Amphiseum Software
       email: gvtsvariani@gmail.com
 repository-code: https://github.com/givikuna/nixfiles

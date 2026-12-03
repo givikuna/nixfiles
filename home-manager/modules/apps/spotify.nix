@@ -1,10 +1,27 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  home.packages = with pkgs; [
-    spotify
-    spotify-player
-  ];
+  config = lib.mkIf groups.desktopers {
+    home.packages =
+      [ ]
+      ++
+        lib.optionals
+          (
+            let
+              is-desktop = groups.desktopers;
+            in
+            is-desktop
+          )
+          (
+            with pkgs;
+            [
+              spotify
+              spotify-player
+            ]
+          );
+  };
 }
