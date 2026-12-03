@@ -14,7 +14,7 @@
       # ../../packages/configurations/applications/zed/package.nix
       ../../packages/configurations/applications/vscode/package.nix
     ]
-    ++ lib.optionals (groups.grammers || groups.desktopers) [
+    ++ lib.optionals (groups.grammers && groups.desktopers) [
       ../../packages/configurations/applications/gram/package.nix
     ];
 

@@ -1,8 +1,10 @@
 {
   pkgs,
+  ygrps,
+  groups,
   ...
 }:
-{
+ygrps.mkIf groups.gnomeadwaitaers {
   home.packages = [
     # gnome.nautilus
     # gnome.gnome-tweaks

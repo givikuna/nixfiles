@@ -291,8 +291,30 @@
       ];
     };
 
-    sls-steamers = [
-      # "minotaur"
-    ];
+    sls-steamers = {
+      members = [
+        # "minotaur"
+      ];
+      enforces = [
+        "steamers"
+      ];
+    };
+
+    steamers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
+
+    gnomeadwaitaers = {
+      members = [ ];
+      enforces = [
+        "desktopers"
+      ];
+    };
   };
 }

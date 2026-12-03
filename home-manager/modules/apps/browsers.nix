@@ -9,7 +9,7 @@
     lib.optionals groups.desktopers [
       ../../packages/configurations/applications/firefox/package.nix
     ]
-    ++ lib.optionals (groups.flatpakkers || groups.desktopers) [
+    ++ lib.optionals (groups.flatpakkers && groups.desktopers) [
       ./modules/brave.nix
     ];
 
