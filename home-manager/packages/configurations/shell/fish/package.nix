@@ -64,7 +64,7 @@
 
       # git ai
       rmingest = "rm repomix-output.xml";
-      rmaigest = "rm aigest-output.xml";
+      rmaigest = "rm aigest-*.xml";
 
       # fuck larry
       mulgs = "most-used-langs -u givikuna -R al-go-rithms";
