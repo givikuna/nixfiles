@@ -63,11 +63,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795821083,
-        "narHash": "sha256-AXZITJLXsRzLyUcaxnNxM3tshbVcrfbIFEM+KmWuMHo=",
+        "lastModified": 1796446255,
+        "narHash": "sha256-8OlxXQvw5sG5xScUqFUa6ql/kRypFcl+MxM4Xk1poj8=",
         "owner": "givikuna",
         "repo": "aigest",
-        "rev": "e6ab06d119d8505195b9421086925fc2643f6647",
+        "rev": "5547c08ec4ff4785eac4ca23555f2385acdd007b",
         "type": "github"
       },
       "original": {
@@ -874,14 +874,15 @@
     "gvpkgs": {
       "inputs": {
         "fenix": "fenix_2",
+        "mk-script": "mk-script",
         "nixpkgs": "nixpkgs_9"
       },
       "locked": {
-        "lastModified": 1795571387,
-        "narHash": "sha256-WbM36jehBvCry5ErDiwhQy1ctNu8QWQiJIVlWSEf1sc=",
+        "lastModified": 1795585847,
+        "narHash": "sha256-JnlUpqYJc9SwCzksUHPhRb3vmG81cNbdr3akA+Zb30w=",
         "owner": "givikuna",
         "repo": "gvpkgs",
-        "rev": "2b5f632b7a928132d4647df14b34e565089a146f",
+        "rev": "9e27126b23b151c08cf69c3172fa7dedcd75fe49",
         "type": "github"
       },
       "original": {
@@ -1101,6 +1102,21 @@
       }
     },
     "mk-script_2": {
+      "locked": {
+        "lastModified": 1791945913,
+        "narHash": "sha256-pItCgq4jo8VZXfOGmekUOzHu/kA7QewXOfrj0tXSlek=",
+        "owner": "givikuna",
+        "repo": "nix-mkScript",
+        "rev": "c7093e3e5bfcef5c3ec7f3e9662a54f87733bcfd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "givikuna",
+        "repo": "nix-mkScript",
+        "type": "github"
+      }
+    },
+    "mk-script_3": {
       "locked": {
         "lastModified": 1791945913,
         "narHash": "sha256-pItCgq4jo8VZXfOGmekUOzHu/kA7QewXOfrj0tXSlek=",
@@ -2030,7 +2046,7 @@
     },
     "resumeworks": {
       "inputs": {
-        "mk-script": "mk-script_2",
+        "mk-script": "mk-script_3",
         "nixpkgs": "nixpkgs_17",
         "systems": "systems_6"
       },
@@ -2109,7 +2125,7 @@
         "gvpkgs": "gvpkgs",
         "home-manager": "home-manager_2",
         "luciole": "luciole",
-        "mk-script": "mk-script",
+        "mk-script": "mk-script_2",
         "multiverse": "multiverse",
         "nix-flatpak": "nix-flatpak",
         "nix-gaming": "nix-gaming",
