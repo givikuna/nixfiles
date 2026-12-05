@@ -2,6 +2,7 @@
   pkgs,
   lib,
   groups,
+  ygrps,
   ...
 }:
 #let
@@ -30,7 +31,6 @@
     ./devtools/direnv.nix
     ./devtools/nix.nix
     ./devtools/shell.nix
-    ./devtools/aigest.nix
     # ./devtools/nickel.nix
   ]
   ++ lib.optionals groups.imbaers [
@@ -41,6 +41,9 @@
     ./devtools/frege.nix
     ./devtools/ballerina.nix
     ./devtools/livescript.nix
+  ]
+  ++ ygrps.optionals groups.aigesters [
+    ./devtools/aigest.nix
   ];
 
   home.packages = with pkgs; [

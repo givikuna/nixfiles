@@ -1,7 +1,9 @@
-{ ... }:
+{ lib, groups, ... }:
 {
-  imports = [
-    ./packages/packages.nix
-    ./configs/configs.nix
-  ];
+  imports =
+    [ ]
+    ++ lib.optionals groups.hyprgruvboxers [
+      ./packages/packages.nix
+      ./configs/configs.nix
+    ];
 }

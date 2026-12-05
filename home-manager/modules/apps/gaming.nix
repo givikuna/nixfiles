@@ -1,27 +1,46 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  imports = [
-    ./modules/sls-steam.nix
+  imports =
+    [ ]
+    ++ lib.optionals (groups.nix-gamers || groups.desktopers) [
+      # ./modules/sls-steam.nix
 
-    ../../packages/configurations/applications/prismlauncher/package.nix
-  ];
+      ../../packages/configurations/applications/prismlauncher/package.nix
+    ];
 
-  home.packages = with pkgs; [
-    protonup-qt
-    mangohud
-    # itch
-    lutris
-    heroic
-  ];
+  config = lib.mkIf groups.desktopers (
+    lib.mkMerge [
+      {
+        home.packages =
+          [ ]
+          ++ lib.optionals groups.nix-gamers (
+            with pkgs;
+            [
+              protonup-qt
+              mangohud
+              # itch
+              lutris
+              heroic
+            ]
+          );
+      }
 
-  services.flatpak.packages = [
-    # "ro.go.hmlendea.SokoGrump"
-    # "com.endlessnetwork.aqueducts"
-    # "sh.ppy.osu"
-    "com.mojang.Minecraft"
-    "org.vinegarhq.Sober"
-  ];
+      (lib.mkIf groups.flatpakkers {
+        services.flatpak.packages =
+          [ ]
+          ++ lib.optionals (groups.nix-gamers || groups.flatpakkers) [
+            # "ro.go.hmlendea.SokoGrump"
+            # "com.endlessnetwork.aqueducts"
+            # "sh.ppy.osu"
+            "com.mojang.Minecraft"
+            "org.vinegarhq.Sober"
+          ];
+      })
+    ]
+  );
 }

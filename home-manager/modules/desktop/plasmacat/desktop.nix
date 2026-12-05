@@ -1,5 +1,7 @@
-{ ... }: {
-  imports = [
-    ./packages/packages.nix
-  ];
+{ lib, groups, ... }: {
+  imports =
+    [ ]
+    ++ lib.optionals groups.plasmacatters [
+      ./packages/packages.nix
+    ];
 }

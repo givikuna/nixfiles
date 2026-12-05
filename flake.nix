@@ -71,6 +71,9 @@
     # unit testing
     nixtest.url = "gitlab:TECHNOFAB/nixtest?dir=lib";
 
+    # host groups
+    ygrps.url = "github:givikuna/ygrps";
+
     #
 
     #
@@ -159,7 +162,7 @@
     #                  PACKAGES
     # ============================================
 
-    # ripgrep
+    # rip
     rip.url = "github:cesarferreira/rip";
     rip.inputs.nixpkgs.follows = "nixpkgs";
 

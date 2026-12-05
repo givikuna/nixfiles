@@ -1,34 +1,41 @@
 {
   inputs,
+  groups,
+  lib,
   ...
 }:
 {
   imports =
-    with inputs;
-    with sls-steam;
-    with homeModules;
-    [
-      sls-steam
-    ];
+    [ ]
+    ++ lib.optionals (groups.sls-steamers && groups.steamers) (
+      with inputs;
+      with sls-steam;
+      with homeModules;
+      [
+        sls-steam
+      ]
+    );
 
-  services.sls-steam = {
-    config = {
-      PlayNotOwnedGames = true;
-      DisableFamilyShareLock = true;
+  config = lib.mkIf (with groups; (sls-steamers && steamers)) {
+    services.sls-steam = {
+      config = {
+        PlayNotOwnedGames = true;
+        DisableFamilyShareLock = true;
 
-      Notifications = true;
-      API = false;
+        Notifications = true;
+        API = false;
 
-      WarnHashMissmatch = true;
+        WarnHashMissmatch = true;
 
-      AdditionalApps = [
-        620
-        400
-        753640
-      ];
+        AdditionalApps = [
+          620
+          400
+          753640
+        ];
 
-      DlcData = {
-        #
+        DlcData = {
+          #
+        };
       };
     };
   };

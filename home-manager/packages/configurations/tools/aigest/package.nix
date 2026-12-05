@@ -1,5 +1,16 @@
-{ pkgs, ... }: {
-  home.packages = with pkgs; [
-    aigest
-  ];
+{
+  pkgs,
+  ygrps,
+  groups,
+  ...
+}:
+{
+  home.packages =
+    [ ]
+    ++ ygrps.optionals groups.aigesters (
+      with pkgs;
+      [
+        aigest
+      ]
+    );
 }

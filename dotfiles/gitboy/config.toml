@@ -9,6 +9,7 @@ repos = [
     "https://github.com/givikuna/ysyldur.git",
     "https://github.com/givikuna/yndrium.git",
     "https://github.com/givikuna/gvpkgs.git",
+    "https://github.com/givikuna/ygrps.git",
 
     # programming languages
     "https://github.com/Loid-Project/loid.git",

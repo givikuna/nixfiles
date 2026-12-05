@@ -3,11 +3,7 @@ tmp
 symmetric.key
 se
 
-nh-osNBG2Xj
-nh-osFJn60F
-nh-oseWUBs4
-
 .devenv
 .direnv
 
-aigest-output.xml
+aigest-*.xml

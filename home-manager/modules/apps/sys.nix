@@ -1,12 +1,21 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  home.packages = with pkgs; [
-    # easyeffects
-    nwg-displays
-    pwvucontrol
-    pavucontrol
-  ];
+  config = lib.mkIf groups.desktopers {
+    home.packages =
+      [ ]
+      ++ lib.optionals groups.desktopers (
+        with pkgs;
+        [
+          # easyeffects
+          nwg-displays
+          pwvucontrol
+          pavucontrol
+        ]
+      );
+  };
 }

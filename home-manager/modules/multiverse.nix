@@ -1,9 +1,9 @@
 {
-  lib,
+  ygrps,
   groups,
   ...
 }:
-lib.mkIf groups.multiversers {
+ygrps.mk-if groups.multiversers {
   multiverse = {
     enable = true;
 

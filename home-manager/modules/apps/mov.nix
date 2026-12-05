@@ -1,13 +1,19 @@
 {
   # pkgs,
+  lib,
+  groups,
   ...
 }:
 {
-  imports = [
-    # ../../packages/configurations/applications/gonwatch/package.nix
-  ];
+  imports =
+    [ ]
+    ++ lib.optionals groups.desktopers [
+      # ../../packages/configurations/applications/gonwatch/package.nix
+    ];
 
-  home.packages =  [
-    # ani-cli
-  ];
+  config = lib.mkIf groups.desktopers {
+    home.packages = [
+      # ani-cli
+    ];
+  };
 }
