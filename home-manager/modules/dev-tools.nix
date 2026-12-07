@@ -13,7 +13,7 @@
     # ./devtools/android-dev.nix
 
     ./devtools/c.nix
-    ./devtools/javascript.nix
+    # ./devtools/javascript.nix
     # ./devtools/lua.nix
     ./devtools/make.nix
     ./devtools/python.nix
