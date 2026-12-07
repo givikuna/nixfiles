@@ -316,5 +316,12 @@
         "desktopers"
       ];
     };
+
+    gitboyers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+      ];
+    };
   };
 }

@@ -12,16 +12,17 @@
     ./modules/cli-tools.nix
     ./modules/scripts.nix
 
-    ./modules/gtk.nix
-
     ./modules/cursor.nix
     ./modules/fonts.nix
 
     ./modules/dev-tools.nix
-    ./modules/gamedev.nix
     ./modules/security.nix
 
     ./modules/hardware.nix
+  ]
+  ++ lib.optionals groups.desktopers [
+    ./modules/gamedev.nix
+    ./modules/gtk.nix
   ]
   ++ lib.optionals groups.guixers [
     ./modules/guix.nix

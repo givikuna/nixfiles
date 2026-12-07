@@ -1,4 +1,11 @@
-{ pkgs, inputs, ... }: {
+{
+  pkgs,
+  inputs,
+  groups,
+  ygrps,
+  ...
+}:
+ygrps.mk-if groups.gitboyers {
   home.packages = [
     inputs.gitboy.packages.${pkgs.system}.default
   ];
