@@ -18,7 +18,7 @@
         useQuickCss = true;
 
         themeLinks = [
-          "https://raw.githubusercontent.com/shvedes/discord-gruvbox/refs/heads/main/gruvbox-dark.theme.css"
+          "https://codeberg.org/giviko/gv-themes/raw/branch/main/nixcord/gruvbox-dark.theme.css"
         ];
 
         frameless = true;

@@ -12,6 +12,7 @@
     # zptr
     ../../packages/configurations/tools/zptr/package.nix
 
+    ./modules/comma.nix
     ./modules/top.nix
     ./modules/git.nix
     ./modules/json.nix

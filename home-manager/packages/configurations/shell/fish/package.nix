@@ -79,6 +79,9 @@
       # git
       ggraph = "git-graph -d -S -s d -f \"%h %an %ae %s %n\" -w -m simple";
       ggraphh = "git-graph -d -S -s d -f \"%H %an %ae %s %n\" -w -m simple";
+
+      # commas
+      c-scc = ", scc";
     };
 
     plugins = [

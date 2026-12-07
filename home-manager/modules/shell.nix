@@ -26,7 +26,6 @@
 
   home.packages = with pkgs; [
     superfile
-    comma
 
     libsecret
   ];

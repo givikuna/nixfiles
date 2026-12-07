@@ -25,7 +25,7 @@
     evix.url = "github:manic-systems/evix";
 
     # ogygia
-    ogygia.url = "github:JakeHillion/ogygia-nix";
+    # ogygia.url = "github:JakeHillion/ogygia-nix";
 
     # flake mgmt
     # flake-utils.url = "github:numtide/flake-utils";
@@ -130,6 +130,10 @@
     # nix user repository
     nur.url = "github:nix-community/NUR";
     nur.inputs.nixpkgs.follows = "nixpkgs";
+
+    # nix index
+    nix-index-database.url = "github:nix-community/nix-index-database";
+    nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
 
     #
 
