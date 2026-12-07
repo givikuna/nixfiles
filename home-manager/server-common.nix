@@ -10,6 +10,7 @@
 
     ./modules/shell.nix
     ./modules/cli-tools.nix
+    ./modules/dev-tools.nix
     ./modules/scripts.nix
   ]
   ++ lib.optionals groups.guixers [

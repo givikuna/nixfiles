@@ -12,3 +12,6 @@ dolphinrc linguist-language=INI
 *.toml linguist-detectable=true
 *.json linguist-detectable=false
 *.css linguist-detectable=false
+
+*.nu linguist-detectable=true
+*.nu linguist-language=Nu

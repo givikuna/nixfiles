@@ -1,7 +1,7 @@
 { ... }:
 {
   imports = [
-    ../common.nix
+    ../server-common.nix
 
     ./apps/orion.nix
   ];

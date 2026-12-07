@@ -1,0 +1,20 @@
+{ username, ... }: {
+  imports = [
+    ./modules/avahi.nix
+  ];
+
+  fileSystems."/mnt/orion-storage" = {
+    device = "orion.local:/home/${username}/Storage";
+    fsType = "nfs";
+    options = [
+      "nfsvers=4.2"
+      "x-systemd.automount"
+      "noauto"
+      "x-systemd.idle-timeout=600"
+      "x-systemd.mount-timeout=5s"
+      "_netdev"
+      "soft"
+      "timeo=30"
+    ];
+  };
+}

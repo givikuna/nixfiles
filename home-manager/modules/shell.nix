@@ -1,5 +1,7 @@
 {
   pkgs,
+  lib,
+  groups,
   ...
 }:
 {
@@ -22,6 +24,9 @@
     # ../packages/configurations/shell/optnix/package.nix
 
     ../packages/configurations/tools/git/package.nix
+  ]
+  ++ lib.optionals groups.sshers [
+    ./ssh/enable.nix
   ];
 
   home.packages = with pkgs; [

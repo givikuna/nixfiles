@@ -1,5 +1,5 @@
 { ... }: {
   imports = [
-    ./services/forgejo.nix
+    ./services/nfs.nix
   ];
 }

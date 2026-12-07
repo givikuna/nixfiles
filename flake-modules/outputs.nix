@@ -24,7 +24,7 @@ let
       # "nomad"
       "pilgrim"
       # "colossus"
-      # "orion"
+      "orion"
       # "hammond"
     ];
   };
@@ -46,9 +46,9 @@ let
         # colossus = {
         #   type = "desktop";
         # };
-        # orion = {
-        #   type = "server";
-        # };
+        orion = {
+          type = "server";
+        };
       };
     in
     builtins.mapAttrs (

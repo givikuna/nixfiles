@@ -1,15 +1,15 @@
-{ ... }: {
-  services.nfs.server.enable = true;
-  services.nfs.server.exports = ''
-    /home/givik/Storage 10.100.0.0/24(rw,sync,no_subtree_check)
-  '';
+{ username, ... }:
+{
+  systemd.tmpfiles.rules = [
+    "d /home/${username}/Storage 0755 ${username} users -"
+  ];
 
-  networking.firewall.interfaces."nebula.seraphim".allowedTCPPorts = [
-    2049
-    111
-  ];
-  networking.firewall.interfaces."nebula.seraphim".allowedUDPPorts = [
-    2049
-    111
-  ];
+  services.nfs.server = {
+    enable = true;
+    exports = ''
+      /home/${username}/Storage 192.168.1.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=100)
+    '';
+  };
+
+  networking.firewall.allowedTCPPorts = [ 2049 ];
 }

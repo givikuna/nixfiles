@@ -31,6 +31,7 @@ let
     "nix-fingerprint.elv"
     "git-remote-add.rkt"
     "gh-num-id.sh"
+    "seraphim.sh"
   ];
 in
 {

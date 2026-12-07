@@ -85,6 +85,7 @@
       members = [
         "minotaur"
         "pilgrim"
+        "orion"
       ];
     };
 
@@ -279,7 +280,11 @@
       ];
     };
 
-    serverers = { };
+    serverers = {
+      members = [
+        "orion"
+      ];
+    };
 
     hyprlanders = {
       members = [
@@ -321,6 +326,23 @@
       members = [
         "minotaur"
         "pilgrim"
+      ];
+    };
+
+    sshers = {
+      members = [
+        "minotaur"
+        "orion"
+      ];
+    };
+
+    orion-mnters = {
+      members = [
+        "orion"
+        "minotaur"
+      ];
+      enforces = [
+        "sshers"
       ];
     };
   };
