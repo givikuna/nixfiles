@@ -1,5 +1,7 @@
 {
   username,
+  groups,
+  lib,
   ...
 }:
 {
@@ -11,11 +13,12 @@
     ./modules/misc.nix
     ./modules/system.nix
 
-    ./modules/orion-mnt.nix
-
     ../_modules/sec/firejail.nix
 
     ../_modules/licenses/android_sdk.nix
+  ]
+  ++ lib.optionals groups.orion-mnters [
+    ./modules/orion-mnt.nix
   ];
 
   networking.hostName = "minotaur";

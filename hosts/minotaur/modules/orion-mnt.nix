@@ -1,4 +1,10 @@
-{ username, ... }: {
+{
+  username,
+  ygrps,
+  groups,
+  ...
+}:
+ygrps.mk-if groups.orion-mnters {
   imports = [
     ./modules/avahi.nix
   ];
@@ -15,6 +21,12 @@
       "_netdev"
       "soft"
       "timeo=30"
+      "x-gvfs-show"
+      "x-gvfs-name=Orion"
     ];
   };
+
+  systemd.tmpfiles.rules = [
+    "L+ /home/${username}/Orion - - - - /mnt/orion-storage"
+  ];
 }

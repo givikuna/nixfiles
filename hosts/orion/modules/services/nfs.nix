@@ -7,7 +7,7 @@
   services.nfs.server = {
     enable = true;
     exports = ''
-      /home/${username}/Storage 192.168.1.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=100)
+      /home/${username}/Storage 192.168.0.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=100)
     '';
   };
 
