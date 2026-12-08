@@ -1,6 +1,8 @@
 {
   pkgs,
   config,
+  ygrps,
+  groups,
   ...
 }:
 let
@@ -21,9 +23,14 @@ in
     ]
     ++ (
       let
-        multiverse-pkgs = with multiverse; [
-          typescript-language-server
-        ];
+        multiverse-pkgs =
+          [ ]
+          ++ ygrps.optionals groups.multiversers (
+            with multiverse;
+            [
+              typescript-language-server
+            ]
+          );
       in
       multiverse-pkgs
     );

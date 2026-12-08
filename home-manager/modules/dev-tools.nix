@@ -44,6 +44,9 @@
   ]
   ++ ygrps.optionals groups.aigesters [
     ./devtools/aigest.nix
+  ]
+  ++ ygrps.optionals groups.multiversers [
+    ./devtools/javascript.nix
   ];
 
   home.packages = with pkgs; [
