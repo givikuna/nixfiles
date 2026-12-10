@@ -116,5 +116,6 @@ repos = [
 [folders."~/Edu"]
 repos = [
     "https://github.com/givikuna/tdd-idris.git",
-    "https://codeberg.org/giviko/kokatests"
+    "https://codeberg.org/giviko/kokatests",
+    "https://github.com/givikuna/ru-508-340-term-paper.git",
 ]
