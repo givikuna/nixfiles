@@ -721,11 +721,11 @@
         "nixpkgs": "nixpkgs_9"
       },
       "locked": {
-        "lastModified": 1795585847,
-        "narHash": "sha256-JnlUpqYJc9SwCzksUHPhRb3vmG81cNbdr3akA+Zb30w=",
+        "lastModified": 1796892337,
+        "narHash": "sha256-3qThi6qr6+ATNnkgYVjChi41KM9gMD7z/01A0QqH8Ic=",
         "owner": "givikuna",
         "repo": "gvpkgs",
-        "rev": "9e27126b23b151c08cf69c3172fa7dedcd75fe49",
+        "rev": "62515144eb0f015aadddcbee3eb5df74687de67e",
         "type": "github"
       },
       "original": {

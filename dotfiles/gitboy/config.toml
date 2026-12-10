@@ -24,6 +24,7 @@ repos = [
 
     # shell
     "https://github.com/givikuna/zptr.git",
+    "https://github.com/givikuna/xiu.git",
 
     # math
     "https://github.com/givikuna/codensity-transformations-with-yoneda-lemma",

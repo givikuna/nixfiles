@@ -41,6 +41,7 @@
     ./devtools/frege.nix
     ./devtools/ballerina.nix
     ./devtools/livescript.nix
+    ./devtools/tl.nix
   ]
   ++ ygrps.optionals groups.aigesters [
     ./devtools/aigest.nix
