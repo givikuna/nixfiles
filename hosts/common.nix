@@ -27,6 +27,7 @@
     ./_modules/overlays/nur.nix
 
     ./_modules/misc/fonts.nix
+    ./_modules/misc/nix-ld.nix
 
     ./_modules/nix/default.nix
 

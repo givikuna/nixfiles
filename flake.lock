@@ -47,11 +47,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796538784,
-        "narHash": "sha256-H9WxA6tPRcN8DjotCONCCJd8L0Ms+0JKPs1XIKyA2g8=",
+        "lastModified": 1797040813,
+        "narHash": "sha256-062CK8ehhqaG5P7omVjRLv2mWLax9DNZ01nLx79A85g=",
         "owner": "givikuna",
         "repo": "aigest",
-        "rev": "eea112d8713a38fbaaa9c32cd42c01562f83247f",
+        "rev": "3c0c15cb9dc8a8935d5663f2dac579e4b4920553",
         "type": "github"
       },
       "original": {
