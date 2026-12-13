@@ -9,7 +9,7 @@ ygrps.mk-if groups.mwauners {
 
     gitRemote = {
       provider = "github";
-      url = "git@github.com:givikuna/mwaune-vault-1.git";
+      url = "github.com/givikuna/mwaune-vault-1.git";
       encrypted = true;
       passwordFile = "/run/ynternals/mwaune-vault-1-sec";
     };
@@ -23,6 +23,12 @@ ygrps.mk-if groups.mwauners {
       "set-theory"
       "category-theory"
       "zfc-set-theory"
+      "lambda-calculus"
+      "programming"
+      "functional-programming"
+      "computer-science"
+      "artificial-intelligence"
+      "graph-theory"
     ];
 
     customTypes = [

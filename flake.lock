@@ -1068,11 +1068,11 @@
         "nixpkgs": "nixpkgs_12"
       },
       "locked": {
-        "lastModified": 1797154583,
-        "narHash": "sha256-79DUbA+LbCxqA7lJZxlL+3K21FDdkxES3LNHeLVEeow=",
+        "lastModified": 1797160883,
+        "narHash": "sha256-CvfFNIN3nvHUmKIzKGv6ZgRnBPxwMpiK1/CSdA80fHs=",
         "owner": "givikuna",
         "repo": "mwaune",
-        "rev": "d49c384aca82a7b4bb4745f8db9f397faa1fbcb3",
+        "rev": "5d39ec94a19f96ae222c2bb23a0fdbc564b70be9",
         "type": "github"
       },
       "original": {
