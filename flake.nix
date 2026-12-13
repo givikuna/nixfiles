@@ -213,6 +213,9 @@
     # file mgmt
     luciole.url = "github:noctalia-dev/luciole";
 
+    # books
+    mwaune.url = "github:givikuna/mwaune";
+
     #
 
     #

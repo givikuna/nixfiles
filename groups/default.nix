@@ -345,5 +345,14 @@
         "sshers"
       ];
     };
+
+    mwauners = {
+      members = [
+        "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
   };
 }

@@ -25,6 +25,8 @@
       XDG_WORK_DIR = "${config.home.homeDirectory}/Work";
       XDG_EDU_DIR = "${config.home.homeDirectory}/Edu";
 
+      XDG_BOOKS_DIR = "${config.home.homeDirectory}/Books";
+
       XDG_TESTING_DIR = "${config.home.homeDirectory}/Testing";
       XDG_MACHINES_DIR = "${config.home.homeDirectory}/Machines";
       XDG_BUILDERS_DIR = "${config.home.homeDirectory}/Builders";

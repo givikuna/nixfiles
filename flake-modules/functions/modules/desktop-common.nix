@@ -53,5 +53,16 @@
         ];
       }
     ];
+
+    mwauners = [
+      # ============================================
+      #                  MWAUNE
+      # ============================================
+      {
+        home-manager.sharedModules = [
+          inputs.mwaune.homeManagerModules.default
+        ];
+      }
+    ];
   };
 }

@@ -44,6 +44,9 @@
   ]
   ++ lib.optionals groups.neocosmiccers [
     ./modules/desktop/neocosmic/desktop.nix
+  ]
+  ++ lib.optionals groups.mwauners [
+    ./modules/apps/books.nix
   ];
 
   home.username = username;
