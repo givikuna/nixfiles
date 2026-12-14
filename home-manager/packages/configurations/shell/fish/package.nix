@@ -82,6 +82,9 @@
 
       # commas
       c-scc = ", scc";
+
+      # narmerover
+      narmer-v1 = "narmer | cat /etc/nixos/scripts/narmers/v1.txt";
     };
 
     plugins = [

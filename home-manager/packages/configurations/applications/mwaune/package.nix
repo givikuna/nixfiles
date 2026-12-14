@@ -59,7 +59,7 @@ ygrps.mk-if groups.mwauners {
       "manual"
     ];
 
-    calmModeDefault = true;
+    calmModeDefault = false;
     autoExtractMetadata = true;
   };
 }

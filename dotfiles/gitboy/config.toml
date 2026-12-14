@@ -53,6 +53,7 @@ repos = [
 
     # lib dev
     "https://codeberg.org/giviko/struktured.git",
+    "https://github.com/givikuna/orthos.git",
 
     # misc
     "https://github.com/givikuna/fantasy.git",

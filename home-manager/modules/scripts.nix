@@ -32,6 +32,7 @@ let
     "git-remote-add.rkt"
     "gh-num-id.sh"
     "seraphim.sh"
+    "narmer.py"
   ];
 in
 {
