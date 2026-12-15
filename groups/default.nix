@@ -29,6 +29,7 @@
     flatpakkers = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
       ];
       enforces = [
@@ -49,6 +50,7 @@
     proton-vpners = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
       ];
       enforces = [
@@ -85,6 +87,7 @@
       members = [
         "minotaur"
         "pilgrim"
+        "colossus"
         "orion"
       ];
     };
@@ -136,6 +139,7 @@
 
     grammers = {
       members = [
+        "colossus"
         "minotaur"
       ];
       enforces = [
@@ -146,6 +150,7 @@
     hyprgruvboxers = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
         # "colossus"
       ];
@@ -199,6 +204,7 @@
     dockerers = {
       members = [
         "pilgrim"
+        "colossus"
         "minotaur"
       ];
     };
@@ -212,6 +218,7 @@
     multiversers = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
         # "orion"
         # "hammond"
@@ -251,6 +258,7 @@
     aigesters = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
       ];
     };
@@ -272,6 +280,7 @@
     desktopers = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
         # "colossus"
       ];
@@ -289,6 +298,7 @@
     hyprlanders = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
       ];
       enforces = [
@@ -325,6 +335,7 @@
     gitboyers = {
       members = [
         "minotaur"
+        "colossus"
         "pilgrim"
       ];
     };

@@ -23,7 +23,7 @@ let
       "minotaur"
       # "nomad"
       "pilgrim"
-      # "colossus"
+      "colossus"
       "orion"
       # "hammond"
     ];
@@ -43,9 +43,9 @@ let
         pilgrim = {
           type = "desktop";
         };
-        # colossus = {
-        #   type = "desktop";
-        # };
+        colossus = {
+          type = "desktop";
+        };
         orion = {
           type = "server";
         };
