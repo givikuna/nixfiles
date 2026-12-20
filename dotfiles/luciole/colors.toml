@@ -2,7 +2,7 @@
 primary                = "#EA9E48"
 on_primary             = "#000000"
 primary_container      = "#3c3c3c"
-on_primary_container   = "#AE5328"
+on_primary_container   = "#ddc4b8"
 
 secondary              = "#99A8B4"
 on_secondary           = "#2c2c2c"

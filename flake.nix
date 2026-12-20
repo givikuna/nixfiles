@@ -216,6 +216,9 @@
     # books
     mwaune.url = "github:givikuna/mwaune";
 
+    # narancia
+    narancia.url = "github:givikuna/narancia";
+
     #
 
     #
