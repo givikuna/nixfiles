@@ -1,0 +1,828 @@
+nixos/
+├── .ai-training-ignore
+├── .devenv/
+│   ├── bash-bash
+│   ├── bootstrap/
+│   │   ├── bootstrapLib.nix
+│   │   ├── default.nix
+│   │   └── resolve-lock.nix
+│   ├── gc/
+│   │   ├── shell
+│   │   └── task-config-devenv-config-task-config
+│   ├── imports.txt
+│   ├── input-paths.txt
+│   ├── load-exports
+│   ├── nix-eval-cache.db
+│   ├── nix-eval-cache.db.init.lock
+│   ├── nixpkgs-config-c46eff8321b73149.nix
+│   ├── profile
+│   ├── run
+│   ├── state/
+│   │   ├── files.json
+│   │   ├── tasks.db
+│   │   └── tasks.db.init.lock
+│   └── task-names.txt
+├── .direnv/
+├── .envrc
+├── .gitattributes
+├── .github/
+│   ├── .keep
+│   └── workflows/
+│       └── ci.yml
+├── .gitignore
+├── .prettierrc
+├── .version
+├── .vscode/
+│   ├── PythonImportHelper-v2-Completion.json
+│   └── settings.json
+├── aigest-output.xml
+├── aigest.json
+├── Architecture.md
+├── CITATION.cff
+├── CODE_OF_CONDUCT.md
+├── CODEOWNERS
+├── CONTRIBUTING.md
+├── COPYRIGHT
+├── devenv.lock
+├── devenv.nix
+├── docs/
+│   ├── apps.md
+│   ├── changes.md
+│   ├── design.md
+│   ├── desktops.md
+│   ├── dotfiles.md
+│   ├── hosts.md
+│   ├── nix.md
+│   ├── README.md
+│   ├── scripts.md
+│   ├── secrets.md
+│   ├── shell.md
+│   └── users.md
+├── dotfiles/
+│   ├── dolphin/
+│   │   └── dolphinrc
+│   ├── dunst/
+│   │   └── dunstrc
+│   ├── emacs/
+│   │   └── init.el
+│   ├── fastfetch/
+│   │   ├── config.jsonc
+│   │   └── rocket-racoon.png
+│   ├── firefox/
+│   │   ├── gnomecat/
+│   │   └── hyprgruvbox/
+│   │       ├── userChrome/
+│   │       │   └── userChrome.css
+│   │       └── userContent/
+│   │           └── userContent.css
+│   ├── fontconfig/
+│   │   └── fonts.conf
+│   ├── gitboy/
+│   │   └── config.toml
+│   ├── helix/
+│   │   └── config.toml
+│   ├── hypr/
+│   │   ├── hypridle.conf
+│   │   ├── hyprland.lua
+│   │   ├── hyprlock.conf
+│   │   ├── hyprpaper.conf
+│   │   ├── monitors.lua
+│   │   └── monitors.txt
+│   ├── kitty/
+│   │   ├── gnomecat/
+│   │   │   └── .keep
+│   │   └── hyprgruvbox/
+│   │       └── kitty.conf
+│   ├── Kvantum/
+│   │   ├── kvantum.kvconfig
+│   │   └── themes/
+│   │       └── Gruvbox-Dark-Brown/
+│   │           ├── Gruvbox-Dark-Brown.kvconfig
+│   │           └── Gruvbox-Dark-Brown.svg
+│   ├── lazyspotify/
+│   │   └── .keep
+│   ├── luciole/
+│   │   └── colors.toml
+│   ├── micro/
+│   │   └── settings.json
+│   ├── mov-cli/
+│   │   └── config.toml
+│   ├── nushell/
+│   │   └── config.nu
+│   ├── nvim/
+│   │   └── init.lua
+│   ├── rofi/
+│   │   └── config.rasi
+│   ├── starship/
+│   │   └── starship.toml
+│   ├── swayimg/
+│   │   └── init.lua
+│   ├── themes/
+│   │   └── .keep
+│   ├── walker/
+│   │   ├── config.toml
+│   │   └── themes/
+│   │       └── gruvbox/
+│   │           └── style.css
+│   ├── waybar/
+│   │   ├── config.json
+│   │   └── style.css
+│   ├── wezterm/
+│   │   └── wezterm.lua
+│   ├── wyrten/
+│   │   ├── aibrain/
+│   │   │   ├── Chipper/
+│   │   │   │   └── .keep
+│   │   │   ├── common/
+│   │   │   │   └── .keep
+│   │   │   ├── Horrek/
+│   │   │   │   └── .keep
+│   │   │   ├── Kahl-175/
+│   │   │   │   └── .keep
+│   │   │   └── OlvarD/
+│   │   │       └── .keep
+│   │   └── aichat/
+│   │       ├── config.yaml
+│   │       ├── roles/
+│   │       │   ├── Chipper.md
+│   │       │   ├── Horrek.md
+│   │       │   ├── Kahl-175.md
+│   │       │   └── OlvarD.md
+│   │       └── roles.yaml
+│   ├── xmonad/
+│   │   └── xmonad.hs
+│   └── yazi/
+│       ├── keymap.toml
+│       ├── theme.toml
+│       └── yazi.toml
+├── flake-modules/
+│   ├── functions/
+│   │   ├── mkHost.nix
+│   │   └── modules/
+│   │       ├── common.nix
+│   │       ├── desktop-common.nix
+│   │       ├── modules/
+│   │       │   └── .keep
+│   │       └── server-common.nix
+│   ├── outputs.nix
+│   └── tests/
+│       └── tests.nix
+├── flake.lock
+├── flake.nix
+├── gleam.toml
+├── groups/
+│   └── default.nix
+├── guix/
+│   ├── channels.scm
+│   ├── home.scm
+│   └── manifest.scm
+├── home-manager/
+│   ├── common.nix
+│   ├── hosts/
+│   │   ├── apps/
+│   │   │   ├── colossus.nix
+│   │   │   ├── minotaur.nix
+│   │   │   ├── nomad.nix
+│   │   │   ├── orion.nix
+│   │   │   └── pilgrim.nix
+│   │   ├── colossus.nix
+│   │   ├── minotaur.nix
+│   │   ├── nomad.nix
+│   │   ├── orion.nix
+│   │   └── pilgrim.nix
+│   ├── modules/
+│   │   ├── apps/
+│   │   │   ├── basics.nix
+│   │   │   ├── books.nix
+│   │   │   ├── browsers.nix
+│   │   │   ├── davinci.nix
+│   │   │   ├── discord.nix
+│   │   │   ├── file-mgmt.nix
+│   │   │   ├── gaming.nix
+│   │   │   ├── modules/
+│   │   │   │   ├── brave.nix
+│   │   │   │   └── sls-steam.nix
+│   │   │   ├── mov.nix
+│   │   │   ├── spotify.nix
+│   │   │   ├── sys.nix
+│   │   │   ├── term.nix
+│   │   │   ├── tor-browser.nix
+│   │   │   ├── torrent.nix
+│   │   │   └── txt-edit.nix
+│   │   ├── cli-tools.nix
+│   │   ├── cursor.nix
+│   │   ├── desktop/
+│   │   │   ├── gnomeadwaita/
+│   │   │   │   ├── configs/
+│   │   │   │   │   └── .keep
+│   │   │   │   ├── desktop.nix
+│   │   │   │   └── packages/
+│   │   │   │       └── .keep
+│   │   │   ├── hyprgruvbox/
+│   │   │   │   ├── configs/
+│   │   │   │   │   ├── configs.nix
+│   │   │   │   │   ├── firefox/
+│   │   │   │   │   │   └── config.nix
+│   │   │   │   │   └── kitty/
+│   │   │   │   │       └── config.nix
+│   │   │   │   ├── desktop.nix
+│   │   │   │   └── packages/
+│   │   │   │       ├── dunst/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── flameshot/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── hypr/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── packages.nix
+│   │   │   │       ├── rofi/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── swayimg/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── swayosd/
+│   │   │   │       │   └── package.nix
+│   │   │   │       ├── walker/
+│   │   │   │       │   └── package.nix
+│   │   │   │       └── waybar/
+│   │   │   │           └── package.nix
+│   │   │   ├── neocosmic/
+│   │   │   │   ├── configs/
+│   │   │   │   │   ├── configs.nix
+│   │   │   │   │   └── firefox/
+│   │   │   │   │       └── config.nix
+│   │   │   │   ├── desktop.nix
+│   │   │   │   └── settings/
+│   │   │   │       └── settings.nix
+│   │   │   └── plasmacat/
+│   │   │       ├── desktop.nix
+│   │   │       └── packages/
+│   │   │           ├── elisa/
+│   │   │           │   └── package.nix
+│   │   │           ├── kate/
+│   │   │           │   └── .keep
+│   │   │           └── packages.nix
+│   │   ├── dev-tools.nix
+│   │   ├── devtools/
+│   │   │   ├── aigest.nix
+│   │   │   ├── android-dev.nix
+│   │   │   ├── ballerina.nix
+│   │   │   ├── c.nix
+│   │   │   ├── debug.nix
+│   │   │   ├── devenv.nix
+│   │   │   ├── direnv.nix
+│   │   │   ├── frege.nix
+│   │   │   ├── imba.nix
+│   │   │   ├── javascript.nix
+│   │   │   ├── jdk.nix
+│   │   │   ├── jj.nix
+│   │   │   ├── livescript.nix
+│   │   │   ├── lua.nix
+│   │   │   ├── make.nix
+│   │   │   ├── moonscript.nix
+│   │   │   ├── nickel.nix
+│   │   │   ├── nix.nix
+│   │   │   ├── perl.nix
+│   │   │   ├── python.nix
+│   │   │   ├── qt.nix
+│   │   │   ├── racket.nix
+│   │   │   ├── shell.nix
+│   │   │   ├── spell-checker.nix
+│   │   │   └── tl.nix
+│   │   ├── fhs/
+│   │   │   └── vscode-fhs.nix
+│   │   ├── folders.nix
+│   │   ├── fonts.nix
+│   │   ├── gamedev.nix
+│   │   ├── gtk.nix
+│   │   ├── guix.nix
+│   │   ├── hardware/
+│   │   │   └── .keep
+│   │   ├── hardware.nix
+│   │   ├── multiverse.nix
+│   │   ├── nutils/
+│   │   │   ├── modules/
+│   │   │   │   ├── comma.nix
+│   │   │   │   ├── fetch.nix
+│   │   │   │   ├── git.nix
+│   │   │   │   ├── himalaya.nix
+│   │   │   │   ├── html.nix
+│   │   │   │   ├── json.nix
+│   │   │   │   ├── log.nix
+│   │   │   │   └── top.nix
+│   │   │   └── nutils.nix
+│   │   ├── scripts.nix
+│   │   ├── security.nix
+│   │   ├── shell.nix
+│   │   ├── ssh/
+│   │   │   ├── enable.nix
+│   │   │   └── mod/
+│   │   │       └── orion-mnt.nix
+│   │   └── wyrten.nix
+│   ├── packages/
+│   │   ├── configurations/
+│   │   │   ├── applications/
+│   │   │   │   ├── chronicler/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── discord/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── dolphin/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── firefox/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── gram/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── helix/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── kitty/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── luciole/
+│   │   │   │   │   ├── package.nix
+│   │   │   │   │   └── themes/
+│   │   │   │   │       └── gruvbox.nix
+│   │   │   │   ├── micro/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── mwaune/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── neovim/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── nixcord/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── prismlauncher/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── resumeworks/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── thunderbird/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── vscode/
+│   │   │   │   │   └── package.nix
+│   │   │   │   └── zed/
+│   │   │   │       └── package.nix
+│   │   │   ├── shell/
+│   │   │   │   ├── elvish/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── fastfetch/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── fish/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── gitboy/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── nh/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── nix-index/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── nushell/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── optnix/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── pay-respects/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── starship/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── tmux/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── wezterm/
+│   │   │   │   │   └── package.nix
+│   │   │   │   ├── yazi/
+│   │   │   │   │   └── package.nix
+│   │   │   │   └── zsh/
+│   │   │   │       └── package.nix
+│   │   │   └── tools/
+│   │   │       ├── aigest/
+│   │   │       │   └── package.nix
+│   │   │       ├── anubis-fetch/
+│   │   │       │   └── package.nix
+│   │   │       ├── bat/
+│   │   │       │   └── package.nix
+│   │   │       ├── broot/
+│   │   │       │   └── package.nix
+│   │   │       ├── emacs/
+│   │   │       │   └── package.nix
+│   │   │       ├── git/
+│   │   │       │   └── package.nix
+│   │   │       ├── narancia/
+│   │   │       │   └── package.nix
+│   │   │       ├── zoxide/
+│   │   │       │   └── package.nix
+│   │   │       └── zptr/
+│   │   │           └── package.nix
+│   │   └── derivations/
+│   │       ├── applications/
+│   │       │   ├── fyrox-project-manager/
+│   │       │   │   └── package.nix
+│   │       │   └── tuxedo/
+│   │       │       └── derivation.nix
+│   │       ├── security/
+│   │       │   └── anonsurf/
+│   │       │       └── derivation.nix
+│   │       └── tools/
+│   │           ├── imba/
+│   │           │   └── derivation.nix
+│   │           └── livescript/
+│   │               ├── derivation.nix
+│   │               └── package-lock.json
+│   └── server-common.nix
+├── hosts/
+│   ├── _hotfix/
+│   │   ├── default.nix
+│   │   └── err/
+│   │       └── gtk-err.nix
+│   ├── _modules/
+│   │   ├── _meta/
+│   │   │   ├── multiverse/
+│   │   │   │   └── ollama.nix
+│   │   │   └── xdg/
+│   │   │       ├── mod/
+│   │   │       │   ├── apps/
+│   │   │       │   │   └── luciole.nix
+│   │   │       │   └── default/
+│   │   │       │       └── common.nix
+│   │   │       └── portal.nix
+│   │   ├── ai/
+│   │   │   └── default.nix
+│   │   ├── certs/
+│   │   │   └── common.nix
+│   │   ├── daemons/
+│   │   │   ├── default.nix
+│   │   │   └── options/
+│   │   │       ├── ananicy-cpp.nix
+│   │   │       ├── openrazer.nix
+│   │   │       └── power-profiles.nix
+│   │   ├── desktops/
+│   │   │   ├── cosmic_mod/
+│   │   │   │   └── system76-scheduler.nix
+│   │   │   ├── cosmic.nix
+│   │   │   ├── gnome_mod/
+│   │   │   │   └── gdm.nix
+│   │   │   ├── gnome.nix
+│   │   │   ├── hyprland.nix
+│   │   │   ├── modules/
+│   │   │   │   ├── swayosd.nix
+│   │   │   │   ├── tuigreet.nix
+│   │   │   │   ├── wayland/
+│   │   │   │   │   ├── modules/
+│   │   │   │   │   │   └── wayland-session-vars.nix
+│   │   │   │   │   └── wayland.nix
+│   │   │   │   └── x11/
+│   │   │   │       └── .keep
+│   │   │   ├── plasma.nix
+│   │   │   └── ryoku.nix
+│   │   ├── docker/
+│   │   │   └── mod.nix
+│   │   ├── evix/
+│   │   │   └── mod.nix
+│   │   ├── fhs/
+│   │   │   └── .keep
+│   │   ├── gaming/
+│   │   │   ├── apps/
+│   │   │   │   ├── modules/
+│   │   │   │   │   └── sls-steam.nix
+│   │   │   │   ├── retroarch.nix
+│   │   │   │   └── steam-config.nix
+│   │   │   ├── system/
+│   │   │   │   ├── hardware/
+│   │   │   │   │   └── optimization/
+│   │   │   │   │       └── opengl-graphics.nix
+│   │   │   │   ├── programs/
+│   │   │   │   │   ├── gamemode.nix
+│   │   │   │   │   └── gamescope.nix
+│   │   │   │   └── services/
+│   │   │   │       └── thermald.nix
+│   │   │   └── tools/
+│   │   │       └── .keep
+│   │   ├── gc/
+│   │   │   ├── mod/
+│   │   │   │   └── angrr.nix
+│   │   │   └── mod.nix
+│   │   ├── glistix/
+│   │   │   └── mod.nix
+│   │   ├── guix/
+│   │   │   └── mod.nix
+│   │   ├── kernel/
+│   │   │   ├── default.nix
+│   │   │   └── options/
+│   │   │       ├── boot/
+│   │   │       │   ├── default.nix
+│   │   │       │   └── options/
+│   │   │       │       ├── default.nix
+│   │   │       │       ├── packages/
+│   │   │       │       │   ├── default.nix
+│   │   │       │       │   └── options/
+│   │   │       │       │       ├── default.nix
+│   │   │       │       │       ├── kernel-variant/
+│   │   │       │       │       │   ├── default.nix
+│   │   │       │       │       │   └── variants.nix
+│   │   │       │       │       └── packages/
+│   │   │       │       │           ├── default.nix
+│   │   │       │       │           └── options/
+│   │   │       │       │               └── bbswitch.nix
+│   │   │       │       ├── params/
+│   │   │       │       │   ├── default.nix
+│   │   │       │       │   └── options/
+│   │   │       │       │       └── split_lock_detect.nix
+│   │   │       │       └── sysctl/
+│   │   │       │           ├── default.nix
+│   │   │       │           └── options/
+│   │   │       │               ├── default.nix
+│   │   │       │               ├── params/
+│   │   │       │               │   ├── default.nix
+│   │   │       │               │   └── options/
+│   │   │       │               │       ├── default.nix
+│   │   │       │               │       ├── kernel.yama.ptrace_scope.nix
+│   │   │       │               │       ├── net.ipv4.conf.all.accept_redirects.nix
+│   │   │       │               │       ├── net.ipv4.conf.all.rp_filter.nix
+│   │   │       │               │       ├── net.ipv4.conf.default.rp_filter.nix
+│   │   │       │               │       ├── net.ipv4.icmp_echo_ignore_broadcasts.nix
+│   │   │       │               │       ├── net.ipv4.tcp_syncookies.nix
+│   │   │       │               │       ├── net.ipv6.conf.all.accept_redirects.nix
+│   │   │       │               │       ├── vm.max_map_count.nix
+│   │   │       │               │       └── vm.swappiness.nix
+│   │   │       │               └── profiles/
+│   │   │       │                   ├── default.nix
+│   │   │       │                   └── options/
+│   │   │       │                       ├── gaming-minotaur.nix
+│   │   │       │                       └── security-nomad.nix
+│   │   │       ├── default.nix
+│   │   │       ├── drivers/
+│   │   │       │   ├── default.nix
+│   │   │       │   └── options/
+│   │   │       │       ├── nvidia_cachyos.nix
+│   │   │       │       ├── nvidia_stable.nix
+│   │   │       │       └── xpadneo.nix
+│   │   │       └── services/
+│   │   │           ├── default.nix
+│   │   │           └── scx/
+│   │   │               ├── default.nix
+│   │   │               └── options/
+│   │   │                   ├── default.nix
+│   │   │                   ├── enable/
+│   │   │                   │   └── default.nix
+│   │   │                   └── scheduler/
+│   │   │                       ├── default.nix
+│   │   │                       └── options/
+│   │   │                           ├── bpfland.nix
+│   │   │                           ├── lavd.nix
+│   │   │                           ├── rustland.nix
+│   │   │                           └── rusty.nix
+│   │   ├── licenses/
+│   │   │   └── android_sdk.nix
+│   │   ├── misc/
+│   │   │   ├── boxes.nix
+│   │   │   ├── fonts.nix
+│   │   │   ├── nix-ld.nix
+│   │   │   └── postgresql.nix
+│   │   ├── nix/
+│   │   │   ├── default.nix
+│   │   │   └── mod/
+│   │   │       └── fmt.nix
+│   │   ├── overlays/
+│   │   │   └── nur.nix
+│   │   ├── packaging/
+│   │   │   ├── distrobox.nix
+│   │   │   ├── flatpak.nix
+│   │   │   ├── modules/
+│   │   │   │   └── distroboxDockerCompat.nix
+│   │   │   └── unfree.nix
+│   │   ├── rewindvm/
+│   │   │   └── mod.nix
+│   │   ├── screen-record/
+│   │   │   ├── default.nix
+│   │   │   └── modules/
+│   │   │       └── gpu-screen-recorder.nix
+│   │   ├── sec/
+│   │   │   ├── audit.nix
+│   │   │   ├── firejail.nix
+│   │   │   ├── firewall/
+│   │   │   │   ├── colossus/
+│   │   │   │   │   └── default.nix
+│   │   │   │   ├── minotaur/
+│   │   │   │   │   └── default.nix
+│   │   │   │   ├── nomad/
+│   │   │   │   │   └── default.nix
+│   │   │   │   ├── orion/
+│   │   │   │   │   └── default.nix
+│   │   │   │   └── pilgrim/
+│   │   │   │       └── default.nix
+│   │   │   ├── firewall.nix
+│   │   │   ├── protonvpn.nix
+│   │   │   ├── tools/
+│   │   │   │   └── default.nix
+│   │   │   └── tor.nix
+│   │   ├── secrets/
+│   │   │   └── ynternals.nix
+│   │   ├── seraphim/
+│   │   │   ├── client.nix
+│   │   │   └── lighthouse.nix
+│   │   ├── services/
+│   │   │   └── searx.nix
+│   │   ├── session_variables/
+│   │   │   ├── desktop/
+│   │   │   │   ├── gnomecat/
+│   │   │   │   │   ├── vars/
+│   │   │   │   │   │   └── GTK_THEME.nix
+│   │   │   │   │   └── vars.nix
+│   │   │   │   └── hyprgruvbox/
+│   │   │   │       ├── vars/
+│   │   │   │       │   └── GTK_THEME.nix
+│   │   │   │       └── vars.nix
+│   │   │   └── system/
+│   │   │       └── .keep
+│   │   ├── settings/
+│   │   │   └── calm-rebuild.nix
+│   │   ├── system/
+│   │   │   ├── bluetooth.nix
+│   │   │   ├── boot/
+│   │   │   │   ├── grub.nix
+│   │   │   │   └── systemd.nix
+│   │   │   ├── boot.nix
+│   │   │   ├── keyring.nix
+│   │   │   ├── pipewire.nix
+│   │   │   ├── printing.nix
+│   │   │   └── shell-dec.nix
+│   │   ├── tynix/
+│   │   │   └── mod.nix
+│   │   └── virt/
+│   │       └── waydroid.nix
+│   ├── colossus/
+│   │   └── configuration.nix
+│   ├── common.nix
+│   ├── hammond/
+│   │   ├── configuration.nix
+│   │   └── modules/
+│   │       ├── disko.nix
+│   │       ├── nginx.nix
+│   │       └── system.nix
+│   ├── minotaur/
+│   │   ├── configuration.nix
+│   │   ├── hardware-configuration.nix
+│   │   └── modules/
+│   │       ├── desktop.nix
+│   │       ├── misc.nix
+│   │       ├── modules/
+│   │       │   ├── avahi.nix
+│   │       │   ├── gaming-optimization.nix
+│   │       │   ├── session_variables/
+│   │       │   │   ├── vars/
+│   │       │   │   │   ├── __GL_SHADER_DISK_CACHE_SIZE.nix
+│   │       │   │   │   └── __GL_SHADER_DISK_CACHE_SKIP_CLEANUP.nix
+│   │       │   │   └── vars.nix
+│   │       │   └── session-variables.nix
+│   │       ├── orion-mnt.nix
+│   │       └── system.nix
+│   ├── nomad/
+│   │   ├── configuration.nix
+│   │   ├── hardware-configuration.nix
+│   │   └── modules/
+│   │       ├── kernel.nix
+│   │       ├── mod.nix
+│   │       ├── modules/
+│   │       │   ├── dns.nix
+│   │       │   ├── session_variables/
+│   │       │   │   ├── default.nix
+│   │       │   │   └── vars/
+│   │       │   │       └── _JAVA_AWT_WM_NONREPARENTING.nix
+│   │       │   └── usbguard.nix
+│   │       └── security.nix
+│   ├── orion/
+│   │   ├── configuration.nix
+│   │   ├── hardware-configuration.nix
+│   │   └── modules/
+│   │       ├── services/
+│   │       │   ├── forgejo.nix
+│   │       │   └── nfs.nix
+│   │       ├── services.nix
+│   │       └── system.nix
+│   ├── pilgrim/
+│   │   ├── configuration.nix
+│   │   ├── hardware-configuration.nix
+│   │   └── modules/
+│   │       ├── desktop.nix
+│   │       ├── hardware.nix
+│   │       ├── misc.nix
+│   │       └── system.nix
+│   └── server-common.nix
+├── icons/
+│   ├── Osu-Logo.png
+│   ├── Roblox-Logo.png
+│   └── SokoGrump-Logo.png
+├── install.sh
+├── LICENSE
+├── nixtants/
+│   ├── default.nix
+│   ├── domains/
+│   │   └── default.nix
+│   ├── hosts/
+│   │   ├── colossus/
+│   │   │   └── default.nix
+│   │   ├── default.nix
+│   │   ├── hammond/
+│   │   │   └── default.nix
+│   │   ├── minotaur/
+│   │   │   └── default.nix
+│   │   ├── nomad/
+│   │   │   └── default.nix
+│   │   ├── orion/
+│   │   │   └── default.nix
+│   │   └── pilgrim/
+│   │       └── default.nix
+│   └── users/
+│       ├── default.nix
+│       └── givik/
+│           ├── codeberg/
+│           │   └── default.nix
+│           ├── default.nix
+│           └── github/
+│               └── default.nix
+├── QUICKSTART.md
+├── README.md
+├── ROADMAP.md
+├── robots.txt
+├── scripts/
+│   ├── cconvert.rkt
+│   ├── dd-k.pl
+│   ├── edit-system.elv
+│   ├── gh-num-id.sh
+│   ├── git-remote-add.rkt
+│   ├── ingcpy.sh
+│   ├── most-used-langs.py
+│   ├── move-please.sh
+│   ├── narmer.py
+│   ├── narmers/
+│   │   └── v1.txt
+│   ├── nix-fingerprint.elv
+│   ├── nixos-config.tui.elv
+│   ├── ntest.rkt
+│   ├── post-install.nu
+│   ├── proj.elv
+│   ├── pull-system.sh
+│   ├── push-system.sh
+│   ├── rebuild-system.py
+│   ├── seraphim.sh
+│   └── update-system.sh
+├── secrets.json
+├── SECURITY.md
+├── seraphim/
+│   └── .keep
+├── stylua.toml
+├── symmetric.key
+├── tests/
+│   ├── common/
+│   │   ├── desktop/
+│   │   │   └── .keep
+│   │   └── server/
+│   │       └── .keep
+│   └── hosts/
+│       ├── colossus/
+│       │   └── eval_test.nix
+│       ├── minotaur/
+│       │   ├── drivers_test.nix
+│       │   ├── eval_test.nix
+│       │   ├── kernel_test.nix
+│       │   ├── scripts/
+│       │   │   ├── test-storage-mounts.py
+│       │   │   └── verify-kernel-params.sh
+│       │   └── storage_mount_test.nix
+│       ├── nomad/
+│       │   └── eval_test.nix
+│       ├── orion/
+│       │   └── eval_test.nix
+│       └── pilgrim/
+│           └── eval_test.nix
+├── tmp/
+│   └── mem.txt
+├── topology/
+│   └── .keep
+└── wallpapers/
+    ├── wallpaper1.jpg
+    ├── wallpaper10.png
+    ├── wallpaper11.jpg
+    ├── wallpaper12.png
+    ├── wallpaper13.jpg
+    ├── wallpaper14.jpg
+    ├── wallpaper15.jpg
+    ├── wallpaper16.jpg
+    ├── wallpaper17.jpg
+    ├── wallpaper18.webp
+    ├── wallpaper19.jpg
+    ├── wallpaper2.jpg
+    ├── wallpaper20.jpg
+    ├── wallpaper21.jpg
+    ├── wallpaper22.jpg
+    ├── wallpaper23.jpg
+    ├── wallpaper24.jpg
+    ├── wallpaper25.png
+    ├── wallpaper26.jpg
+    ├── wallpaper27.jpg
+    ├── wallpaper28.jpg
+    ├── wallpaper29.png
+    ├── wallpaper3.jpg
+    ├── wallpaper30.jpg
+    ├── wallpaper31.jpg
+    ├── wallpaper32.jpg
+    ├── wallpaper33.webp
+    ├── wallpaper34.jpg
+    ├── wallpaper35.png
+    ├── wallpaper4.jpg
+    ├── wallpaper5.jpg
+    ├── wallpaper6.png
+    ├── wallpaper7.png
+    ├── wallpaper8.png
+    └── wallpaper9.jpg
