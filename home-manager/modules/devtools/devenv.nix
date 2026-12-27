@@ -1,9 +1,6 @@
+{ pkgs, inputs, ... }:
 {
-  pkgs,
-  ...
-}:
-{
-  home.packages = with pkgs; [
-    devenv
+  home.packages = [
+    inputs.devenv.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }

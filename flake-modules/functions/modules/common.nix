@@ -124,5 +124,16 @@
       # ============================================
       { nixpkgs.overlays = [ inputs.aigest.overlays.default ]; }
     ];
+
+    factorsealers = [
+      # ============================================
+      #                  Factorseal
+      # ============================================
+      inputs.factorseal.nixosModules.factorseal
+    ];
+
+    ietsers = [
+      inputs.iets.nixosModules.default
+    ];
   };
 }

@@ -1,4 +1,4 @@
-local hostname = (io.popen("hostname"):read("*a")):gsub("%s+", "")
+local hostname = (io.popen("hostname"):read "*a"):gsub("%s+", "")
 
 local monitors
 

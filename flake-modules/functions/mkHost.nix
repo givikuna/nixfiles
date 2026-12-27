@@ -7,6 +7,7 @@
   version ? "unknown",
   ekapkgs,
   gvpkgs,
+  ryokupkgs,
 }:
 inputs.nixpkgs.lib.nixosSystem {
   # for-host returns { groups = <flags>; ygrps = <lib>; }
@@ -17,6 +18,7 @@ inputs.nixpkgs.lib.nixosSystem {
       version
       hostname
       ekapkgs
+      ryokupkgs
       ;
     aigest = inputs.aigest;
   };
@@ -57,6 +59,7 @@ inputs.nixpkgs.lib.nixosSystem {
           host-name = hostname;
           ekapkgs = ekapkgs;
           gvpkgs = gvpkgs;
+          ryokupkgs = ryokupkgs;
         };
 
         users.${username} = import ../../home-manager/hosts/${hostname}.nix;

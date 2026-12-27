@@ -10,23 +10,21 @@
     programs.nixcord = {
       enable = true;
 
-      discord.vencord.enable = true;
-
-      quickCss = "/* */";
-
-      config = {
-        useQuickCss = true;
-
-        themeLinks = [
-          "https://codeberg.org/giviko/gv-themes/raw/branch/main/nixcord/gruvbox-dark.theme.css"
-        ];
-
-        frameless = true;
-
-        plugins = {
-          alwaysAnimate.enable = true;
-        };
-      };
+      # quickCss = "/* */";
+      #
+      # config = {
+      #   useQuickCss = true;
+      #
+      #   themeLinks = [
+      #     "https://codeberg.org/giviko/gv-themes/raw/branch/main/nixcord/gruvbox-dark.theme.css"
+      #   ];
+      #
+      #   frameless = true;
+      #
+      #   plugins = {
+      #     alwaysAnimate.enable = true;
+      #   };
+      # };
     };
 
     xdg.desktopEntries.discord = {

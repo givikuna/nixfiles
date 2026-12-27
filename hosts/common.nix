@@ -93,6 +93,12 @@
   ]
   ++ lib.optionals groups.neocosmiccers [
     ./_modules/desktops/cosmic.nix
+  ]
+  ++ lib.optionals groups.factorsealers [
+    ./_modules/factorseal/default.nix
+  ]
+  ++ lib.optionals groups.ietsers [
+    ./_modules/iets/mod.nix
   ];
 
   # nix allowances

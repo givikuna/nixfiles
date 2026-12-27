@@ -13,7 +13,7 @@
         pdfarranger
         evince
         gnome-disk-utility
-        mission-center
+        # mission-center
 
         haruna
         mpv

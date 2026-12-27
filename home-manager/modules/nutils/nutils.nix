@@ -1,4 +1,10 @@
-{ pkgs, inputs, ... }:
+{
+  pkgs,
+  inputs,
+  lib,
+  groups,
+  ...
+}:
 {
   imports = [
     ../../packages/configurations/tools/zoxide/package.nix # cd
@@ -19,6 +25,9 @@
     ./modules/log.nix
     ./modules/html.nix
     ./modules/fetch.nix
+  ]
+  ++ lib.optionals groups.torlinkers [
+    ./modules/torlink.nix
   ];
 
   home.packages = with pkgs; [

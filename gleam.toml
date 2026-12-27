@@ -1,6 +1,6 @@
 name = "project_name"
 version = "1.0.0"
-target = "nix"
+# target = "nix"
 
 # Fill out these fields if you intend to generate HTML documentation or publish
 # your project to the Hex package manager.

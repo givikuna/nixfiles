@@ -1,10 +1,7 @@
-{
-  config,
-  ...
-}:
+{ config, ... }:
 {
   imports = [
-    ../_meta/multiverse/ollama.nix
+    ../_meta/multiverse/default.nix
   ];
 
   services.ollama = {

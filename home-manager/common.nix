@@ -47,6 +47,9 @@
   ]
   ++ lib.optionals groups.mwauners [
     ./modules/apps/books.nix
+  ]
+  ++ lib.optionals groups.ryokupkgs-users [
+    ./modules/apps/ryoku.nix
   ];
 
   home.username = username;

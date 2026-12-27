@@ -33,6 +33,9 @@
     # determinate nix
     # determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
 
+    # eval
+    iets.url = "github:numtide/iets";
+
     #
 
     #
@@ -218,6 +221,15 @@
 
     # narancia
     narancia.url = "github:givikuna/narancia";
+
+    # passwords
+    factorseal.url = "github:cachix/factorseal";
+
+    # dev shells
+    devenv.url = "github:cachix/devenv";
+
+    # torlink
+    torlink.url = "github:baairon/torlink";
 
     #
 

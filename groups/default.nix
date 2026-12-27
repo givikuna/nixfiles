@@ -20,8 +20,8 @@
 
     guixers = {
       members = [
-        "minotaur"
-        "pilgrim"
+        # "minotaur"
+        # "pilgrim"
       ];
       enforces = [ ];
     };
@@ -363,6 +363,39 @@
       ];
       enforces = [
         "desktopers"
+      ];
+    };
+
+    factorsealers = {
+      members = [
+        # "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
+
+    torlinkers = {
+      members = [
+        "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
+
+    ryokupkgs-users = {
+      members = [
+        "minotaur"
+      ];
+      enforces = [
+        "desktopers"
+      ];
+    };
+
+    ietsers = {
+      members = [
+        "minotaur"
       ];
     };
   };

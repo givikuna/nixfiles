@@ -85,6 +85,7 @@ repos = [
 [folders."~/Projects/Amphiseum"]
 repos = [
     "https://github.com/Amphiseum/website.git",
+    "https://github.com/Amphiseum/shellhaven-studio.git",
 ]
 
 [folders."~/Contrib"]

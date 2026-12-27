@@ -1,0 +1,40 @@
+{
+    "id": "hyprgruvbox",
+    "name": "HyprGruvbox",
+    "mode": "dark",
+    "accent_source": "skin",
+    "decor": "calm",
+    "fonts": {
+        "display": "Roboto Mono",
+        "ui": "Roboto Mono",
+        "mono": "RobotoMono Nerd Font"
+    },
+    "dark": {
+        "paper": "#2c2c2c",
+        "paper_lift": "#3c3836",
+        "paper_sunk": "#282828",
+        "ink": "#d4be98",
+        "ink_dim": "#a89984",
+        "ink_muted": "#928374",
+        "line": "#5a524c",
+        "accent": "#ea9e48",
+        "accent_text": "#282828",
+        "danger": "#ea6963",
+        "success": "#b8bb26",
+        "warn": "#fabd2f"
+    },
+    "light": {
+        "paper": "#fbf1c7",
+        "paper_lift": "#f2e5bc",
+        "paper_sunk": "#ebdbb2",
+        "ink": "#3c3836",
+        "ink_dim": "#7c6f64",
+        "ink_muted": "#928374",
+        "line": "#bdae93",
+        "accent": "#ae5328",
+        "accent_text": "#fbf1c7",
+        "danger": "#9d0006",
+        "success": "#79740e",
+        "warn": "#b57614"
+    }
+}

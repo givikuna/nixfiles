@@ -15,10 +15,10 @@
     ./devtools/c.nix
     # ./devtools/javascript.nix
     # ./devtools/lua.nix
-    ./devtools/make.nix
+    # ./devtools/make.nix
     ./devtools/python.nix
     ./devtools/racket.nix
-    ./devtools/jdk.nix
+    # ./devtools/jdk.nix
     # ./devtools/perl.nix
     ./devtools/jj.nix
 
@@ -37,6 +37,7 @@
     ./devtools/imba.nix
   ]
   ++ lib.optionals groups.gvpkgers [
+    # testing
     ./devtools/moonscript.nix
     ./devtools/frege.nix
     ./devtools/ballerina.nix

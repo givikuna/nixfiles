@@ -13,10 +13,10 @@ end
 if hostname == "minotaur" or hostname == "pilgrim" then
     for _, m in ipairs(require "monitors") do
         hl.monitor {
-            output   = m.name,
-            mode     = m.resolution,
+            output = m.name,
+            mode = m.resolution,
             position = m.position,
-            scale    = m.scale,
+            scale = m.scale,
         }
     end
 end
@@ -166,13 +166,19 @@ hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd "kitty")
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd "firefox")
 
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
-hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen {
-    mode = "maximized",
-    action = "toggle",
-})
-hl.bind(mainMod .. " + V", hl.dsp.window.float {
-    action = "toggle"
-})
+hl.bind(
+    mainMod .. " + F",
+    hl.dsp.window.fullscreen {
+        mode = "maximized",
+        action = "toggle",
+    }
+)
+hl.bind(
+    mainMod .. " + V",
+    hl.dsp.window.float {
+        action = "toggle",
+    }
+)
 
 hl.bind(mainMod .. " + ALT + K", hl.dsp.exec_cmd "hyprctl dispatch pin")
 

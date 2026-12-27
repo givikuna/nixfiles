@@ -16,6 +16,7 @@ let
 
   ekapkgs = inputs.ekapkgs.legacyPackages.${system};
   gvpkgs = inputs.gvpkgs.packages.${system};
+  ryokupkgs = inputs.ryoku.packages.${system};
 
   ygrps-eval = inputs.ygrps.lib.eval {
     defs = ../groups/default.nix;
@@ -58,6 +59,7 @@ let
           inherit hostname;
           ekapkgs = ekapkgs;
           gvpkgs = gvpkgs;
+          ryokupkgs = ryokupkgs;
         }
         // args
       )

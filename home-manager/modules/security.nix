@@ -28,7 +28,7 @@
     # profilers
 
     # search
-    sherlock
+    # sherlock
 
     # password crackers
     john
@@ -43,7 +43,7 @@
     # rev/exp
     ghidra-bin
     radare2
-    binwalk
+    # binwalk
     gdb
     gef
 

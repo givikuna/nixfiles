@@ -30,6 +30,9 @@
       rtest = "r && nix run .#tests";
       rtutrt = "r && rtest && u && rtest && r && rtest";
 
+      # typos
+      r-nh = "r -nh";
+
       # move-please
       mvpls = "move-please";
       mvplse = "mvpls && exit";

@@ -18,6 +18,11 @@
             "ignore": true
         }
     },
+    "excludeFile": [
+        "./flake.lock",
+        "./devenv.lock",
+        "./.vscode/PythonImportHelper-v2-Completion.json"
+    ],
     "profiles": {
         "flakeys": {
             "includeOnly": {
