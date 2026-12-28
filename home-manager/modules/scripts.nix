@@ -14,7 +14,6 @@ let
   };
 
   scripts = [
-    "cconvert.rkt"
     "dd-k.pl"
     "push-system.sh"
     "move-please.sh"
