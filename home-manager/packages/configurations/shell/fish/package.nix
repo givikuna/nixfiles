@@ -29,6 +29,7 @@
       updp = "u && pushs";
       rtest = "r && nix run .#tests";
       rtutrt = "r && rtest && u && rtest && r && rtest";
+      flake-list = "nix flake metadata --json | jq -r '.locks.nodes.root.inputs | keys[]'";
 
       # typos
       r-nh = "r -nh";
