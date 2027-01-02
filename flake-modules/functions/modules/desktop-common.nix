@@ -64,5 +64,17 @@
         ];
       }
     ];
+
+    xiuers = [
+      # ============================================
+      #                      XIU
+      # ============================================
+      inputs.xiu.nixosModules.default
+      {
+        home-manager.sharedModules = [
+          inputs.xiu.homeManagerModules.default
+        ];
+      }
+    ];
   };
 }

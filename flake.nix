@@ -231,6 +231,13 @@
     # torlink
     torlink.url = "github:baairon/torlink";
 
+    # color converting
+    cconvert.url = "github:givikuna/cconvert";
+    cconvert.inputs.nixpkgs.follows = "nixpkgs";
+
+    # xiu
+    xiu.url = "github:givikuna/xiu";
+
     #
 
     #

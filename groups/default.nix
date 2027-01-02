@@ -340,6 +340,17 @@
       ];
     };
 
+    xiuers = {
+      members = [
+        "minotaur"
+        "pilgrim"
+        "colossus"
+      ];
+      enforces = [
+        "gitboyers"
+      ];
+    };
+
     sshers = {
       members = [
         "minotaur"

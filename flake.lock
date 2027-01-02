@@ -120,6 +120,26 @@
         "type": "github"
       }
     },
+    "cconvert": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798580339,
+        "narHash": "sha256-5rkIkA1VO7YVWnN5Df8f+8ELXnHW2gD21X459wYrAD4=",
+        "owner": "givikuna",
+        "repo": "cconvert",
+        "rev": "fee430a5f457df7c8682750983c53ab9e0b22727",
+        "type": "github"
+      },
+      "original": {
+        "owner": "givikuna",
+        "repo": "cconvert",
+        "type": "github"
+      }
+    },
     "chaotic": {
       "inputs": {
         "flake-schemas": "flake-schemas",
@@ -2338,6 +2358,7 @@
         "aigest": "aigest",
         "alejandra": "alejandra",
         "anubis-fetch": "anubis-fetch",
+        "cconvert": "cconvert",
         "chaotic": "chaotic",
         "cosmic-manager": "cosmic-manager",
         "davinci": "davinci",

@@ -18,6 +18,9 @@
     # zptr
     ../../packages/configurations/tools/zptr/package.nix
 
+    # cconvert
+    ../../packages/configurations/tools/cconvert/package.nix
+
     ./modules/comma.nix
     ./modules/top.nix
     ./modules/git.nix
