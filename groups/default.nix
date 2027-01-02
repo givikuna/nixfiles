@@ -132,7 +132,7 @@
 
     evixers = {
       members = [
-        # "minotaur"
+        "minotaur"
         # "pilgrim"
       ];
     };
